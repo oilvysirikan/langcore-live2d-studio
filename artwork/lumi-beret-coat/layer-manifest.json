@@ -1,0 +1,1068 @@
+{
+  "manifestType": "langcore-live2d-character-layer-plan",
+  "manifestVersion": 1,
+  "characterId": "lumi-beret-coat",
+  "characterName": "Lumi",
+  "status": "planning-only-transparent-master-created-four-pass-pending",
+  "sourceDesign": {
+    "silhouette": "fluffy white cat with large blue eyes, pink inner ears, rounded cheeks and a fluffy tail",
+    "outfit": "lavender double-breasted coat with gold buttons and pockets, oversized chest bow with jeweled brooch, cream lace underskirt, purple ankle cuffs and rounded brown shoes",
+    "headwear": "plush lavender beret with a jeweled purple bow and short gold decorative chain",
+    "accessory": "small lavender crossbody shoulder bag with gold trim and a gold leaf applique; strap must be separated into front/back pieces for arm and coat motion",
+    "referenceSource": "User-uploaded image.webp showing the beret, coat, crossbody bag and lace hem design.",
+    "referenceLimit": "Original upload is a single flattened waving pose. It is a design reference, not a separable layered source.",
+    "master": {
+      "status": "created-transparent-cutout",
+      "design": "front-facing full-body neutral A-pose, arms slightly separated from the coat, beret and chest bow visible, crossbody strap and bag on the viewer's right, lace underskirt, tail, ankle cuffs and brown shoes",
+      "canvas": {
+        "width": 1086,
+        "height": 1448,
+        "aspectRatio": "3:4",
+        "format": "PNG",
+        "alpha": "transparent cutout; validate with extractLayerAlpha(mode=native) before splitting"
+      },
+      "sourceEntry": "https://www.magnific.com/app/creation/EbdkBANuuO?utm_source=mcp&utm_medium=ai_connector",
+      "note": "Preserve this master as the canonical source. The previously generated straw-hat/floral-apron master and its turnaround are a separate design variant and must not be reused."
+    }
+  },
+  "targetCanvas": {
+    "width": 1086,
+    "height": 1448,
+    "aspectRatio": "3:4",
+    "colorSpace": "sRGB",
+    "alpha": "native RGBA; verify alpha and edge quality before extraction"
+  },
+  "requirements": {
+    "canonicalMaster": "Created: standalone front neutral A-pose master at 1086x1448, with lavender beret, double-breasted coat, chest bow/jewel, crossbody bag, lace underskirt, tail and brown shoes.",
+    "turnaround": "Generate a new 8-view turnaround matching the beret/coat/bag outfit. Do not reuse the straw-hat/floral-dress turnaround.",
+    "extraction": "Run repository four-pass P1 Body, P2 Face, P3 Head Fur, P4 Eyes on this master only; then generate separate beret, coat, sleeves, bag, strap, tail and footwear refinements as required.",
+    "registration": "All passes remain aligned to the full 1086x1448 logical canvas; use repository SIFT registration and do not resize or crop layers independently before rigkit.",
+    "alpha": "Master is a transparent cutout. Verify true native RGBA alpha, no white matte, no checkerboard and no fur halo before P1.",
+    "hiddenSurfaces": "Repair face/neck/rear-fur coverage, coat torso under bow and bag strap, shoulder caps under sleeves, wrists under cuffs, legs under coat hem, and the tail root. Preserve bag front/back overlap.",
+    "runtimeGate": "Do not create runtime pack.json or rig.json until real native-alpha part PNGs, pivots, bounds, draw order, license and visual QA are complete."
+  },
+  "parts": [
+    {
+      "id": "back_hair",
+      "group": "head",
+      "description": "Rear head fur silhouette under the cheeks and beret",
+      "zIndex": 0,
+      "meshSuggestion": {
+        "cols": 16,
+        "rows": 14
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/back_hair.png",
+      "status": "planned"
+    },
+    {
+      "id": "tail_base",
+      "group": "body",
+      "description": "Tail root segment attached at the lower back",
+      "zIndex": 1,
+      "meshSuggestion": {
+        "cols": 10,
+        "rows": 10
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/tail_base.png",
+      "status": "planned"
+    },
+    {
+      "id": "tail_mid",
+      "group": "body",
+      "description": "Tail middle segment",
+      "zIndex": 2,
+      "meshSuggestion": {
+        "cols": 10,
+        "rows": 10
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/tail_mid.png",
+      "status": "planned"
+    },
+    {
+      "id": "tail_tip",
+      "group": "body",
+      "description": "Tail tip with fluffy silhouette",
+      "zIndex": 3,
+      "meshSuggestion": {
+        "cols": 10,
+        "rows": 10
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/tail_tip.png",
+      "status": "planned"
+    },
+    {
+      "id": "prop_bag_back",
+      "group": "accessory",
+      "description": "Rear layer of the small lavender crossbody bag and rear strap attachment",
+      "zIndex": 4,
+      "meshSuggestion": {
+        "cols": 8,
+        "rows": 12
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/prop_bag_back.png",
+      "status": "planned"
+    },
+    {
+      "id": "leg_R",
+      "group": "body",
+      "description": "Character right leg",
+      "zIndex": 5,
+      "meshSuggestion": {
+        "cols": 8,
+        "rows": 12
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/leg_R.png",
+      "status": "planned"
+    },
+    {
+      "id": "leg_L",
+      "group": "body",
+      "description": "Character left leg",
+      "zIndex": 6,
+      "meshSuggestion": {
+        "cols": 8,
+        "rows": 12
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/leg_L.png",
+      "status": "planned"
+    },
+    {
+      "id": "body_inner",
+      "group": "body",
+      "description": "Neck, torso and under-coat body base",
+      "zIndex": 7,
+      "meshSuggestion": {
+        "cols": 16,
+        "rows": 36
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/body_inner.png",
+      "status": "planned"
+    },
+    {
+      "id": "lace_underskirt",
+      "group": "body",
+      "description": "Cream lace underskirt visible below the coat",
+      "zIndex": 8,
+      "meshSuggestion": {
+        "cols": 16,
+        "rows": 14
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/lace_underskirt.png",
+      "status": "planned"
+    },
+    {
+      "id": "coat_torso",
+      "group": "body",
+      "description": "Main lavender double-breasted coat torso",
+      "zIndex": 9,
+      "meshSuggestion": {
+        "cols": 14,
+        "rows": 12
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/coat_torso.png",
+      "status": "planned"
+    },
+    {
+      "id": "coat_front_panel",
+      "group": "body",
+      "description": "Left/right front coat panels with pockets and gold buttons",
+      "zIndex": 10,
+      "meshSuggestion": {
+        "cols": 12,
+        "rows": 14
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/coat_front_panel.png",
+      "status": "planned"
+    },
+    {
+      "id": "lace_underskirt_edge",
+      "group": "body",
+      "description": "Lace scallop edge and embroidered hem of the underskirt",
+      "zIndex": 11,
+      "meshSuggestion": {
+        "cols": 8,
+        "rows": 4
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/lace_underskirt_edge.png",
+      "status": "planned"
+    },
+    {
+      "id": "lace_coat_hem",
+      "group": "body",
+      "description": "Separate lower lace/hem insert where required for coat-to-skirt motion",
+      "zIndex": 12,
+      "meshSuggestion": {
+        "cols": 12,
+        "rows": 8
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/lace_coat_hem.png",
+      "status": "planned"
+    },
+    {
+      "id": "sleeve_R",
+      "group": "body",
+      "description": "Character right lavender coat sleeve",
+      "zIndex": 13,
+      "meshSuggestion": {
+        "cols": 10,
+        "rows": 10
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/sleeve_R.png",
+      "status": "planned"
+    },
+    {
+      "id": "sleeve_L",
+      "group": "body",
+      "description": "Character left lavender coat sleeve",
+      "zIndex": 14,
+      "meshSuggestion": {
+        "cols": 10,
+        "rows": 10
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/sleeve_L.png",
+      "status": "planned"
+    },
+    {
+      "id": "arm_R",
+      "group": "body",
+      "description": "Character right forearm under the coat sleeve",
+      "zIndex": 15,
+      "meshSuggestion": {
+        "cols": 10,
+        "rows": 14
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/arm_R.png",
+      "status": "planned"
+    },
+    {
+      "id": "arm_L",
+      "group": "body",
+      "description": "Character left forearm under the coat sleeve",
+      "zIndex": 16,
+      "meshSuggestion": {
+        "cols": 10,
+        "rows": 14
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/arm_L.png",
+      "status": "planned"
+    },
+    {
+      "id": "hand_R",
+      "group": "body",
+      "description": "Character right paw / hand",
+      "zIndex": 17,
+      "meshSuggestion": {
+        "cols": 6,
+        "rows": 6
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/hand_R.png",
+      "status": "planned"
+    },
+    {
+      "id": "hand_L",
+      "group": "body",
+      "description": "Character left paw / hand",
+      "zIndex": 18,
+      "meshSuggestion": {
+        "cols": 6,
+        "rows": 6
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/hand_L.png",
+      "status": "planned"
+    },
+    {
+      "id": "shoe_R",
+      "group": "body",
+      "description": "Character right brown shoe",
+      "zIndex": 19,
+      "meshSuggestion": {
+        "cols": 8,
+        "rows": 8
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/shoe_R.png",
+      "status": "planned"
+    },
+    {
+      "id": "shoe_L",
+      "group": "body",
+      "description": "Character left brown shoe",
+      "zIndex": 20,
+      "meshSuggestion": {
+        "cols": 8,
+        "rows": 8
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/shoe_L.png",
+      "status": "planned"
+    },
+    {
+      "id": "boot_cuff_R",
+      "group": "body",
+      "description": "Right purple ankle cuff with gold button",
+      "zIndex": 21,
+      "meshSuggestion": {
+        "cols": 6,
+        "rows": 4
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/boot_cuff_R.png",
+      "status": "planned"
+    },
+    {
+      "id": "boot_cuff_L",
+      "group": "body",
+      "description": "Left purple ankle cuff with gold button",
+      "zIndex": 22,
+      "meshSuggestion": {
+        "cols": 6,
+        "rows": 4
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/boot_cuff_L.png",
+      "status": "planned"
+    },
+    {
+      "id": "neck_shadow",
+      "group": "body",
+      "description": "Dynamic jaw shadow clipped onto body base",
+      "zIndex": 23,
+      "meshSuggestion": {
+        "cols": 6,
+        "rows": 4
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/neck_shadow.png",
+      "status": "planned"
+    },
+    {
+      "id": "coat_collar",
+      "group": "accessory",
+      "description": "Lavender coat collar and neckline under the chest bow",
+      "zIndex": 24,
+      "meshSuggestion": {
+        "cols": 10,
+        "rows": 6
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/coat_collar.png",
+      "status": "planned"
+    },
+    {
+      "id": "brooch",
+      "group": "accessory",
+      "description": "Gold-framed lavender jewel at the chest bow center",
+      "zIndex": 25,
+      "meshSuggestion": {
+        "cols": 4,
+        "rows": 4
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/brooch.png",
+      "status": "planned"
+    },
+    {
+      "id": "prop_bag_front",
+      "group": "accessory",
+      "description": "Lavender bag body and front panel",
+      "zIndex": 26,
+      "meshSuggestion": {
+        "cols": 8,
+        "rows": 12
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/prop_bag_front.png",
+      "status": "planned"
+    },
+    {
+      "id": "prop_bag_applique",
+      "group": "accessory",
+      "description": "Gold leaf applique and decorative details on the bag flap",
+      "zIndex": 27,
+      "meshSuggestion": {
+        "cols": 8,
+        "rows": 12
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/prop_bag_applique.png",
+      "status": "planned"
+    },
+    {
+      "id": "prop_bag_strap",
+      "group": "accessory",
+      "description": "Crossbody strap, split at front/back overlap where needed",
+      "zIndex": 28,
+      "meshSuggestion": {
+        "cols": 6,
+        "rows": 12
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/prop_bag_strap.png",
+      "status": "planned"
+    },
+    {
+      "id": "head_fin_R",
+      "group": "head",
+      "description": "Right organic white cat ear with pink inner fur",
+      "zIndex": 29,
+      "meshSuggestion": {
+        "cols": 6,
+        "rows": 8
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/head_fin_R.png",
+      "status": "planned"
+    },
+    {
+      "id": "head_fin_L",
+      "group": "head",
+      "description": "Left organic white cat ear with pink inner fur",
+      "zIndex": 30,
+      "meshSuggestion": {
+        "cols": 6,
+        "rows": 8
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/head_fin_L.png",
+      "status": "planned"
+    },
+    {
+      "id": "face_base",
+      "group": "head",
+      "description": "Clean face base without eyes, brows, nose or mouth",
+      "zIndex": 31,
+      "meshSuggestion": {
+        "cols": 14,
+        "rows": 14
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/face_base.png",
+      "status": "planned"
+    },
+    {
+      "id": "ear_inner_R",
+      "group": "head",
+      "description": "Right pink inner ear",
+      "zIndex": 32,
+      "meshSuggestion": {
+        "cols": 4,
+        "rows": 6
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/ear_inner_R.png",
+      "status": "planned"
+    },
+    {
+      "id": "ear_inner_L",
+      "group": "head",
+      "description": "Left pink inner ear",
+      "zIndex": 33,
+      "meshSuggestion": {
+        "cols": 4,
+        "rows": 6
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/ear_inner_L.png",
+      "status": "planned"
+    },
+    {
+      "id": "face_muzzle",
+      "group": "face",
+      "description": "Upper and lower muzzle pads",
+      "zIndex": 34,
+      "meshSuggestion": {
+        "cols": 8,
+        "rows": 8
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/face_muzzle.png",
+      "status": "planned"
+    },
+    {
+      "id": "nose",
+      "group": "face",
+      "description": "Pink nose",
+      "zIndex": 35,
+      "meshSuggestion": {
+        "cols": 2,
+        "rows": 2
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/nose.png",
+      "status": "planned"
+    },
+    {
+      "id": "blush_R",
+      "group": "face",
+      "description": "Right cheek blush",
+      "zIndex": 36,
+      "meshSuggestion": {
+        "cols": 4,
+        "rows": 4
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/blush_R.png",
+      "status": "planned"
+    },
+    {
+      "id": "blush_L",
+      "group": "face",
+      "description": "Left cheek blush",
+      "zIndex": 37,
+      "meshSuggestion": {
+        "cols": 4,
+        "rows": 4
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/blush_L.png",
+      "status": "planned"
+    },
+    {
+      "id": "face_whiskers_R",
+      "group": "face",
+      "description": "Right whiskers",
+      "zIndex": 38,
+      "meshSuggestion": {
+        "cols": 6,
+        "rows": 2
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/face_whiskers_R.png",
+      "status": "planned"
+    },
+    {
+      "id": "face_whiskers_L",
+      "group": "face",
+      "description": "Left whiskers",
+      "zIndex": 39,
+      "meshSuggestion": {
+        "cols": 6,
+        "rows": 2
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/face_whiskers_L.png",
+      "status": "planned"
+    },
+    {
+      "id": "eye_R_sclera",
+      "group": "face",
+      "description": "Right eye sclera",
+      "zIndex": 40,
+      "meshSuggestion": {
+        "cols": 8,
+        "rows": 4
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/eye_R_sclera.png",
+      "status": "planned"
+    },
+    {
+      "id": "eye_R_iris",
+      "group": "face",
+      "description": "Right blue iris and pupil",
+      "zIndex": 41,
+      "meshSuggestion": {
+        "cols": 6,
+        "rows": 6
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/eye_R_iris.png",
+      "status": "planned"
+    },
+    {
+      "id": "eye_R_highlight_main",
+      "group": "face",
+      "description": "Right eye main highlight",
+      "zIndex": 42,
+      "meshSuggestion": {
+        "cols": 4,
+        "rows": 4
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/eye_R_highlight_main.png",
+      "status": "planned"
+    },
+    {
+      "id": "eye_R_lashes_lower",
+      "group": "face",
+      "description": "Right lower lashes",
+      "zIndex": 43,
+      "meshSuggestion": {
+        "cols": 6,
+        "rows": 2
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/eye_R_lashes_lower.png",
+      "status": "planned"
+    },
+    {
+      "id": "eye_R_lashes_upper",
+      "group": "face",
+      "description": "Right upper lashes",
+      "zIndex": 44,
+      "meshSuggestion": {
+        "cols": 8,
+        "rows": 4
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/eye_R_lashes_upper.png",
+      "status": "planned"
+    },
+    {
+      "id": "eye_R_crease",
+      "group": "face",
+      "description": "Right eyelid crease",
+      "zIndex": 45,
+      "meshSuggestion": {
+        "cols": 6,
+        "rows": 2
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/eye_R_crease.png",
+      "status": "planned"
+    },
+    {
+      "id": "eye_R_closed",
+      "group": "face",
+      "description": "Right closed-eye line",
+      "zIndex": 46,
+      "meshSuggestion": {
+        "cols": 8,
+        "rows": 4
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/eye_R_closed.png",
+      "status": "planned"
+    },
+    {
+      "id": "eye_L_sclera",
+      "group": "face",
+      "description": "Left eye sclera",
+      "zIndex": 47,
+      "meshSuggestion": {
+        "cols": 8,
+        "rows": 4
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/eye_L_sclera.png",
+      "status": "planned"
+    },
+    {
+      "id": "eye_L_iris",
+      "group": "face",
+      "description": "Left blue iris and pupil",
+      "zIndex": 48,
+      "meshSuggestion": {
+        "cols": 6,
+        "rows": 6
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/eye_L_iris.png",
+      "status": "planned"
+    },
+    {
+      "id": "eye_L_highlight_main",
+      "group": "face",
+      "description": "Left eye main highlight",
+      "zIndex": 49,
+      "meshSuggestion": {
+        "cols": 4,
+        "rows": 4
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/eye_L_highlight_main.png",
+      "status": "planned"
+    },
+    {
+      "id": "eye_L_lashes_lower",
+      "group": "face",
+      "description": "Left lower lashes",
+      "zIndex": 50,
+      "meshSuggestion": {
+        "cols": 6,
+        "rows": 2
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/eye_L_lashes_lower.png",
+      "status": "planned"
+    },
+    {
+      "id": "eye_L_lashes_upper",
+      "group": "face",
+      "description": "Left upper lashes",
+      "zIndex": 51,
+      "meshSuggestion": {
+        "cols": 8,
+        "rows": 4
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/eye_L_lashes_upper.png",
+      "status": "planned"
+    },
+    {
+      "id": "eye_L_crease",
+      "group": "face",
+      "description": "Left eyelid crease",
+      "zIndex": 52,
+      "meshSuggestion": {
+        "cols": 6,
+        "rows": 2
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/eye_L_crease.png",
+      "status": "planned"
+    },
+    {
+      "id": "eye_L_closed",
+      "group": "face",
+      "description": "Left closed-eye line",
+      "zIndex": 53,
+      "meshSuggestion": {
+        "cols": 8,
+        "rows": 4
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/eye_L_closed.png",
+      "status": "planned"
+    },
+    {
+      "id": "mouth_cavity",
+      "group": "face",
+      "description": "Mouth interior / cavity",
+      "zIndex": 54,
+      "meshSuggestion": {
+        "cols": 8,
+        "rows": 6
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/mouth_cavity.png",
+      "status": "planned"
+    },
+    {
+      "id": "mouth_tongue",
+      "group": "face",
+      "description": "Tongue",
+      "zIndex": 55,
+      "meshSuggestion": {
+        "cols": 6,
+        "rows": 4
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/mouth_tongue.png",
+      "status": "planned"
+    },
+    {
+      "id": "mouth_teeth",
+      "group": "face",
+      "description": "Optional upper teeth",
+      "zIndex": 56,
+      "meshSuggestion": {
+        "cols": 6,
+        "rows": 2
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/mouth_teeth.png",
+      "status": "planned"
+    },
+    {
+      "id": "mouth_lip_open",
+      "group": "face",
+      "description": "Open mouth contour",
+      "zIndex": 57,
+      "meshSuggestion": {
+        "cols": 8,
+        "rows": 6
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/mouth_lip_open.png",
+      "status": "planned"
+    },
+    {
+      "id": "mouth_pout",
+      "group": "face",
+      "description": "Pout / O-U mouth shape",
+      "zIndex": 58,
+      "meshSuggestion": {
+        "cols": 6,
+        "rows": 6
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/mouth_pout.png",
+      "status": "planned"
+    },
+    {
+      "id": "mouth_closed",
+      "group": "face",
+      "description": "Closed mouth / smile",
+      "zIndex": 59,
+      "meshSuggestion": {
+        "cols": 8,
+        "rows": 4
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/mouth_closed.png",
+      "status": "planned"
+    },
+    {
+      "id": "brow_R",
+      "group": "face",
+      "description": "Right brow",
+      "zIndex": 60,
+      "meshSuggestion": {
+        "cols": 8,
+        "rows": 2
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/brow_R.png",
+      "status": "planned"
+    },
+    {
+      "id": "brow_L",
+      "group": "face",
+      "description": "Left brow",
+      "zIndex": 61,
+      "meshSuggestion": {
+        "cols": 8,
+        "rows": 2
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/brow_L.png",
+      "status": "planned"
+    },
+    {
+      "id": "headdress_beret_crown",
+      "group": "accessory",
+      "description": "Main plush lavender beret crown",
+      "zIndex": 62,
+      "meshSuggestion": {
+        "cols": 12,
+        "rows": 10
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/headdress_beret_crown.png",
+      "status": "planned"
+    },
+    {
+      "id": "headdress_beret_band",
+      "group": "accessory",
+      "description": "Lower folded beret band",
+      "zIndex": 63,
+      "meshSuggestion": {
+        "cols": 16,
+        "rows": 6
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/headdress_beret_band.png",
+      "status": "planned"
+    },
+    {
+      "id": "headdress_beret_inner",
+      "group": "accessory",
+      "description": "Inner rim and shaded beret underside",
+      "zIndex": 64,
+      "meshSuggestion": {
+        "cols": 12,
+        "rows": 6
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/headdress_beret_inner.png",
+      "status": "planned"
+    },
+    {
+      "id": "headdress_beret_trim",
+      "group": "accessory",
+      "description": "Raised piping and seam detail on the beret",
+      "zIndex": 65,
+      "meshSuggestion": {
+        "cols": 10,
+        "rows": 4
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/headdress_beret_trim.png",
+      "status": "planned"
+    },
+    {
+      "id": "headdress_beret_edge",
+      "group": "accessory",
+      "description": "Small fabric edge/underfold highlight detail",
+      "zIndex": 66,
+      "meshSuggestion": {
+        "cols": 12,
+        "rows": 4
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/headdress_beret_edge.png",
+      "status": "planned"
+    },
+    {
+      "id": "bow_head_main",
+      "group": "accessory",
+      "description": "Large lavender beret bow",
+      "zIndex": 67,
+      "meshSuggestion": {
+        "cols": 10,
+        "rows": 8
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/bow_head_main.png",
+      "status": "planned"
+    },
+    {
+      "id": "bow_head_tail_L",
+      "group": "accessory",
+      "description": "Left beret bow ribbon tail",
+      "zIndex": 68,
+      "meshSuggestion": {
+        "cols": 6,
+        "rows": 12
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/bow_head_tail_L.png",
+      "status": "planned"
+    },
+    {
+      "id": "bow_head_tail_R",
+      "group": "accessory",
+      "description": "Right beret bow ribbon tail",
+      "zIndex": 69,
+      "meshSuggestion": {
+        "cols": 6,
+        "rows": 12
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/bow_head_tail_R.png",
+      "status": "planned"
+    },
+    {
+      "id": "headdress_jewel",
+      "group": "accessory",
+      "description": "Gold-framed purple jewel on the beret bow",
+      "zIndex": 70,
+      "meshSuggestion": {
+        "cols": 4,
+        "rows": 4
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/headdress_jewel.png",
+      "status": "planned"
+    },
+    {
+      "id": "headdress_chain",
+      "group": "accessory",
+      "description": "Short gold decorative chain / hanging ornament on the beret",
+      "zIndex": 71,
+      "meshSuggestion": {
+        "cols": 6,
+        "rows": 12
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/headdress_chain.png",
+      "status": "planned"
+    },
+    {
+      "id": "headdress_ornament_back",
+      "group": "accessory",
+      "description": "Rear jewel settings and small decorative fastening",
+      "zIndex": 72,
+      "meshSuggestion": {
+        "cols": 6,
+        "rows": 12
+      },
+      "pivot": "TBD — measure on registered canonical master",
+      "bounds": "TBD — derive from native-alpha PNG",
+      "asset": "parts/headdress_ornament_back.png",
+      "status": "planned"
+    }
+  ]
+}
