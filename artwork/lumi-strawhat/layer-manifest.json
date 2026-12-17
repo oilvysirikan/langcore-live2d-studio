@@ -8,24 +8,52 @@
     "silhouette": "white fluffy cat, blue eyes, upright triangular ears and fluffy tail",
     "outfit": "lavender floral dress with cream lace collar/apron, layered skirt, purple waist bow, brown shoes",
     "headwear": "wide-brim woven straw hat with white lace trim, purple band, large purple ribbon bow, gold-framed lavender jewel and lavender sprigs",
-    "prop": "woven flower basket with flowers and lavender, purple basket bow",
-    "referenceSource": "a_high_quality_cute_3d_cgi_style_illustration_on.png (1199x1312, RGB; supplied in chat)",
-    "referenceLimit": "single flat image in a waving/holding pose; it is not a neutral aligned front master and does not contain separable source layers"
+    "prop": "Optional accessory set: woven flower basket, flowers/lavender and purple basket bow from the original inspiration artwork. The neutral A-pose master intentionally omits the basket so arm/paw joints remain unobstructed.",
+    "referenceSource": "Current design inspiration: original flattened illustration a_high_quality_cute_3d_cgi_style_illustration_on.png (1199x1312 RGB; includes a flower basket and raised paw).",
+    "referenceLimit": "Original inspiration art remains a prop/costume reference only. A new neutral front master has been generated and background-removed; the new 8-view turnaround is a visual reference sheet, not eight individually registered images.",
+    "master": {
+      "status": "created-transparent-cutout",
+      "design": "front-facing full-body neutral relaxed A-pose; fluffy white cat; blue eyes; woven straw hat with lace, lavender band, purple bow, gold-framed lavender jewel and lavender sprigs; puff-sleeve lavender floral dress; embroidered cream apron; layered skirt; fluffy tail; brown shoes",
+      "canvas": {
+        "width": 1086,
+        "height": 1448,
+        "aspectRatio": "3:4",
+        "format": "PNG",
+        "alpha": "transparent cutout; validate native alpha before rigkit"
+      },
+      "sourceEntry": "https://www.magnific.com/app/creation/Syq9ngXUb8?utm_source=mcp&utm_medium=ai_connector",
+      "canvaWorkingCopy": "https://www.canva.com/d/DD6te3IJR-06Ml8",
+      "note": "Canva conversion is a working copy, not confirmed as anatomical layers. Download the PNG from the Magnific creation delivery panel; signed download URLs are temporary and are intentionally not embedded in this manifest."
+    },
+    "turnaround": {
+      "status": "created-reference-sheet",
+      "views": [
+        "front",
+        "front-right",
+        "right",
+        "back-right",
+        "back",
+        "back-left",
+        "left",
+        "front-left"
+      ],
+      "note": "Single composite reference sheet for visual consistency; not independently registered angle images."
+    }
   },
   "targetCanvas": {
-    "width": 864,
-    "height": 1152,
+    "width": 1086,
+    "height": 1448,
     "aspectRatio": "3:4",
     "colorSpace": "sRGB",
-    "alpha": "native RGBA"
+    "alpha": "transparent RGBA; validate with extractLayerAlpha(mode=native)"
   },
   "requirements": {
-    "canonicalMaster": "Generate a symmetrical front neutral standing/A-pose with arms slightly away from the torso, hat/ears fully visible, legs slightly separated, and complete tail silhouette.",
-    "turnaround": "Create a fresh 8-view turnaround for this straw-hat floral-dress design. Do not reuse the older beret/coat turnaround.",
+    "canonicalMaster": "Created: standalone front full-body neutral relaxed A-pose, 1086x1448 transparent PNG. Preserve native dimensions as the logical canvas; do not resample before SIFT registration.",
+    "turnaround": "Created: a matching 8-view straw-hat/floral-dress composite reference sheet. Use only as visual guidance; do not treat its panels as registered source layers.",
     "extraction": "Four-pass decomposition following .agents/skills/nb3-live2d-studio/references/nb3-batch-split-template.md, then per-part completion from nb3-part-decomposition.md.",
-    "registration": "Every layer must be same-canvas aligned; register each pass; do not resize/crop independently before rigkit extraction.",
-    "alpha": "True transparent RGBA only; no white matte or painted checkerboard.",
-    "hiddenSurfaces": "Repair the covered face/neck/torso/arms/legs/hat/basket regions before motion; keep old complete parts until replacements pass.",
+    "registration": "Keep all layers aligned to the native 1086x1448 master. Do not resize/crop independently before SIFT registration and rigkit extraction.",
+    "alpha": "The master is a transparent background-removal PNG; verify it contains native alpha, no matte/checkerboard and no halo before P1. Every extracted layer must remain native transparent RGBA.",
+    "hiddenSurfaces": "Repair hidden face/ears/hat underlaps, rear head-fur coverage, neck beneath jaw, shoulder caps beneath sleeves, hand/wrist overlaps, legs beneath skirt and tail root. Basket/flowers are optional prop layers, not part of the current master.",
     "runtimeGate": "Do not add src/characters/lumi-strawhat/pack.json or public/characters/lumi-strawhat/rig.json until actual PNG parts, pivots, bounds, draw order, license and QA are complete."
   },
   "parts": [
